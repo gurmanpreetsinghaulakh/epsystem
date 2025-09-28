@@ -1,0 +1,5 @@
+com/payroll/payrollservice/service/PayrollService.class
+com/payroll/payrollservice/controller/PayrollController.class
+com/payroll/payrollservice/repository/SalaryRepository.class
+com/payroll/payrollservice/PayrollServiceApplication.class
+com/payroll/payrollservice/model/Salary.class

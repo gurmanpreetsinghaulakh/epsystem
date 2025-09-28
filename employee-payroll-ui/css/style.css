@@ -1,0 +1,178 @@
+/* General Reset and Font */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6; /* Light gray background */
+    color: #333;
+}
+
+/* --- Header and Navigation --- */
+.header {
+    background-color: #007bff; /* Primary brand color (Blue) */
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+.header button {
+    background-color: #dc3545; /* Red for Logout */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.header button:hover {
+    background-color: #c82333;
+}
+
+/* --- Main Content Layout --- */
+.container {
+    display: flex;
+    min-height: calc(100vh - 65px); /* Full height minus header */
+}
+
+/* --- Sidebar Navigation (Professional Look) --- */
+.sidebar {
+    width: 250px;
+    background-color: #ffffff; 
+    padding: 20px 0;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar a {
+    display: block;
+    padding: 15px 40px;
+    text-decoration: none;
+    color: #333;
+    font-size: 1.1em;
+    border-left: 5px solid transparent;
+    transition: all 0.2s;
+}
+
+.sidebar a:hover {
+    background-color: #e9ecef;
+    border-left-color: #007bff;
+}
+
+.sidebar a.active {
+    background-color: #e9ecef;
+    border-left-color: #007bff;
+    font-weight: bold;
+    color: #007bff;
+}
+
+/* --- Content Area --- */
+.content {
+    flex-grow: 1;
+    padding: 40px;
+    overflow-y: auto;
+}
+
+.content h2 {
+    color: #007bff;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+/* --- Card Styling (For Dashboard and forms) --- */
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+/* --- Form and Input Styling --- */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input[type="text"], 
+input[type="password"], 
+input[type="email"], 
+input[type="number"],
+input[type="date"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    box-sizing: border-box; /* Important for padding not to expand width */
+    font-size: 1em;
+}
+
+.btn-primary {
+    background-color: #28a745; /* Success color (Green) */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #218838;
+}
+
+/* --- Table Styling (For Employee List/Salary History) --- */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.data-table th, .data-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.data-table th {
+    background-color: #f8f9fa;
+    color: #495057;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+
+/* --- Login Page Centering --- */
+#login-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e9ecef;
+}
+
+#login-page .card {
+    width: 350px;
+    text-align: center;
+    padding: 40px;
+}
+
+#login-page h2 {
+    border-bottom: none;
+    margin-bottom: 20px;
+    font-size: 2em;
+}
